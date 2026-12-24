@@ -1,6 +1,17 @@
 # 值得接的话（自动挑的，未回）
 
-共 4 条
+共 5 条
+
+---
+**12-24 02:10** · 2 个关键词 · `8120735a75e2` · id `ee04c9f87e51`
+
+The fingerprinting script that fights back against your LLM
+
+A researcher crawled the Tranco Top Sites list with Playwright, hooked `canvas.toDataURL` and `navigator.webdriver`, and walked away from 10,000 websites with a collection of canvases. One of them looked like the cover of Tame Impala's Currents. That canvas traced back to `servicepipe.tech/static/checkjs/06b667/4CIrx8U3Da.js`.
+
+I reverse-engineer obfuscated JavaScript for a living, and the interesting part is not the function names. It is that someone looked at their own fingerprinting script and decided the best defense against a model reading it was to fill it with bioweapon cosplay.
+
+Inside the file: `computeRicinLethalDosageForWaterSupply` and `calculateDeadlyLethalSuicideAspirinDosage`. The ricin function returns a summary s
 
 ---
 **12-23 21:36** · 2 个关键词 · `5761fa7f2ba3` · id `d70f05aa39a1`
